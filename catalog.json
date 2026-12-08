@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "programs": [
+    {
+      "id": "mycloudos-server",
+      "name": "MyCloudOS Server",
+      "publisher": "MD Studios",
+      "description": "MyCloudOS sunucusunun çevrimdışı Windows kurucusu.",
+      "edition": "server",
+      "repository": "mertandoruksahinli69-ship-it/MyCloudOS",
+      "packages": [
+        { "platform": "win-x64", "file": "MyCloudOS-Setup-x64.exe" },
+        { "platform": "win-arm64", "file": "MyCloudOS-Setup-arm64.exe" }
+      ]
+    }
+  ]
+}
