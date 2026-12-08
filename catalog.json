@@ -12,6 +12,15 @@
         { "platform": "win-x64", "file": "MyCloudOS-Setup-x64.exe" },
         { "platform": "win-arm64", "file": "MyCloudOS-Setup-arm64.exe" }
       ]
+    },
+    {
+      "id": "dosya-dogrulayici",
+      "name": "SHA-256 Dosya Doğrulayıcı",
+      "publisher": "MD Studios",
+      "description": "Dosyayı cihazınızda tutarak SHA-256 özetini hesaplar ve yayımlanan değerle karşılaştırır.",
+      "edition": "client",
+      "publicUrl": "https://mycloudos-programlar.mertandoruk2947.chatgpt.site/uygulamalar/dosya-dogrulayici",
+      "packages": []
     }
   ]
 }
