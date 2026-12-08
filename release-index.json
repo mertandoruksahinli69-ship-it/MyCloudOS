@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "releases": {
+    "mertandoruksahinli69-ship-it/MyCloudOS": {
+      "tag_name": "v0.9.1",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "MyCloudOS-Setup-arm64.exe",
+          "state": "uploaded",
+          "size": 415600858,
+          "digest": "sha256:63566214d93b41944d75f15e8f771babdacd96d03cd28f1d28efd9108dc7b684",
+          "browser_download_url": "https://github.com/mertandoruksahinli69-ship-it/MyCloudOS/releases/download/v0.9.1/MyCloudOS-Setup-arm64.exe"
+        },
+        {
+          "name": "MyCloudOS-Setup-x64.exe",
+          "state": "uploaded",
+          "size": 463106690,
+          "digest": "sha256:b81c86a18e86aca8d23b6832ca9d136c3d4160bf55f002ea548d24452021de43",
+          "browser_download_url": "https://github.com/mertandoruksahinli69-ship-it/MyCloudOS/releases/download/v0.9.1/MyCloudOS-Setup-x64.exe"
+        }
+      ]
+    }
+  }
+}
